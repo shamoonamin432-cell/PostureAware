@@ -1,0 +1,11 @@
+# Exclude sensitive environment variables and credentials
+.env
+backend/.env
+*.json
+!package.json
+!tsconfig.json
+serviceAccountKey.json
+**/serviceAccountKey.json
+backend/config/serviceAccountKey.json
+backend/.env
+.env
